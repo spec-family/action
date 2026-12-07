@@ -52,7 +52,7 @@ jobs:
       - uses: spec-family/action@v0.1.0
         with:
           tool: spec-guard
-          version: 0.35.0
+          version: 0.36.0
           node-version: '26'
       # Each claim a specification labels, against its evidence: once
       # .spec-guard.json configures claims. Without it this step exits 2.
@@ -61,7 +61,7 @@ jobs:
         with:
           tool: spec-guard
           command: claims
-          version: 0.35.0
+          version: 0.36.0
 ```
 
 The first step sets up Node 26 for the job, so the second needs no
@@ -93,7 +93,7 @@ jobs:
         with:
           tool: spec-graph
           command: check
-          version: 0.26.0
+          version: 0.27.0
           node-version: '26'
           sarif: spec-graph.sarif
       - if: ${{ !cancelled() && steps.graph.outputs.sarif != '' }}
@@ -202,7 +202,7 @@ A command that reports no findings, such as `spec-harness doctor` or
 | `tool` | (required) | `spec-guard`, `spec-graph`, `spec-brief` or `spec-harness`. |
 | `command` | none | The tool's command, such as `claims`, `check`, `lint` or `premises`. Without one the tool runs its default command. |
 | `args` | none | The command's arguments and options, one to a line. Nothing splits them on spaces and no shell reads them, so a glob reaches the tool as written. |
-| `version` | none | The exact release to fetch, such as `0.35.0`, when the project has not installed the tool. Never a range or a tag. The project's install runs whenever there is one, and a `version` that names another release is said in a warning. |
+| `version` | none | The exact release to fetch, such as `0.36.0`, when the project has not installed the tool. Never a range or a tag. The project's install runs whenever there is one, and a `version` that names another release is said in a warning. |
 | `working-directory` | `.` | Where the tool runs, from the workspace. |
 | `annotations` | `true` | `true` adds `--format github`, so each finding annotates the pull request; `false` runs the command as `args` give it. |
 | `sarif` | none | A path, from the workspace, to write the findings to as SARIF 2.1.0. The command runs a second time, with `--format sarif`. |
@@ -214,7 +214,7 @@ A command that reports no findings, such as `spec-harness doctor` or
       - uses: spec-family/action@v0.1.0
         with:
           tool: spec-guard
-          version: 0.35.0
+          version: 0.36.0
           args: |
             docs/adr/*.md
             --strict
