@@ -93,7 +93,7 @@ jobs:
         with:
           tool: spec-graph
           command: check
-          version: 0.27.0
+          version: 0.28.0
           node-version: '26'
           sarif: spec-graph.sarif
       - if: ${{ !cancelled() && steps.graph.outputs.sarif != '' }}
