@@ -43,8 +43,8 @@ const EXPECTED = {
     refused: { outcome: 'failure', exit: '2', source: '', version: '', sarif: '' },
   },
   project: {
-    premises: { outcome: 'success', exit: '0', source: 'project', version: '0.24.1', sarif: 'premises.sarif', document: sarifOf('spec-harness', 0) },
-    lint: { outcome: 'success', exit: '0', source: 'project', version: '0.13.1', sarif: '' },
+    premises: { outcome: 'success', exit: '0', source: 'project', version: '0.30.1', sarif: 'premises.sarif', document: sarifOf('spec-harness', 0) },
+    lint: { outcome: 'success', exit: '0', source: 'project', version: '0.18.0', sarif: '' },
     pinned: { outcome: 'success', exit: '0', source: 'project', version: '0.33.1', sarif: '' },
   },
   'old-node': {

@@ -5,8 +5,8 @@
   "description": "A project that installed the spec-family tools itself, for the action's self-test.",
   "license": "MIT",
   "devDependencies": {
-    "@spec-family/spec-brief": "0.13.1",
+    "@spec-family/spec-brief": "0.18.0",
     "@spec-family/spec-guard": "0.33.1",
-    "@spec-family/spec-harness": "0.24.1"
+    "@spec-family/spec-harness": "0.30.1"
   }
 }
