@@ -173,8 +173,10 @@ jobs:
           command: premises
       # spec-harness names a round's brief from the pull request's branch:
       # brief/{id}, brief-{id}, or either after one more name and a slash.
-      # With --if-round, a branch that names no brief, or one that archived
-      # its brief, has no round to audit: the audit says so and passes.
+      # With --if-round, a branch that names no brief has no round to audit:
+      # the audit says so and passes. On the branch that archived its brief it
+      # still reads what the round changed, its rulings and its dependencies
+      # (spec-harness 0.30.1 or later).
       # --base names the branch the round merges into, as GitHub names it,
       # which the round cannot move, and --require-measured fails a run that
       # could not measure the round (spec-harness 0.26.0 or later). The
